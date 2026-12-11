@@ -1,0 +1,17 @@
+# Entorno virtual
+venv/
+
+# Secretos
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs y base vectorial local
+logs/
+chroma_db/
+
+# macOS
+.DS_Store
